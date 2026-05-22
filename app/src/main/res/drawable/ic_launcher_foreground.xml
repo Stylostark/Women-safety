@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Shield Outer Edge -->
+    <path
+        android:fillColor="#EC4899"
+        android:pathData="M 54,18 L 24,28.5 L 24,57 C 24,78 54,88.5 54,88.5 C 54,88.5 84,78 84,57 L 84,28.5 Z" />
+
+    <!-- Innermost Protection Shield -->
+    <path
+        android:fillColor="#FDF2F8"
+        android:pathData="M 54,23.5 L 29,32 L 29,57 C 29,74.5 54,83 54,83 C 54,83 79,74.5 79,57 L 79,32 Z" />
+
+    <!-- Center Security Heart Icon -->
+    <path
+        android:fillColor="#DB2777"
+        android:pathData="M 54,61 C 54,61 41.5,53.5 41.5,45 C 41.5,41.5 44,39 47.5,39 C 49.5,39 52.5,40.5 54,42.5 C 55.5,40.5 58.5,39 60.5,39 C 64,39 66.5,41.5 66.5,45 C 66.5,53.5 54,61 54,61 Z" />
+        
+</vector>

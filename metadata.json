@@ -1,0 +1,6 @@
+{
+  "name": "Women Safety",
+  "description": "SafeHer - A comprehensive safety app that alerts trusted contacts, shares real-time location, monitors safe zones, and features an AI Safety Co-Pilot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
